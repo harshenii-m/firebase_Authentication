@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firebase Sign Up - Modern UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="glass-container">
+        <div class="login-box">
+            <h2>create account</h2>
+            <p class="subtitle">Join us today! Please enter your details.</p>
+
+            <div id="message-box" class="message" style="display: none;"></div>
+
+            <form id="signup-form">
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="enter your  password">
+                </div>
+                <div class="input-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" required placeholder="confirm your password">
+                </div>
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+
+            <div class="auth-links" style="text-align: center; margin-top: 1.5rem;">
+                <p style="color: #cbd5e1; font-size: 0.9rem;">Already have an account? <a href="index.html"
+                        style="color: #6366f1; text-decoration: none; font-weight: 500;">Sign in</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="signup.js"></script>
+</body>
+
+</html>
